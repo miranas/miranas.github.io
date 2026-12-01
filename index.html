@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Miran Asanin — Python Backend & Data Pipeline Developer</title>
+  <meta name="description" content="Python backend and data pipeline developer. Ingestion, PostgreSQL, APIs, Docker and CI/CD. Available for a 4–5 hour/day contract.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <header class="hero">
+      <p class="eyebrow">Python Backend &amp; Data Pipeline Developer</p>
+      <h1>Miran Asanin</h1>
+      <p class="lead">
+        I build and fix data pipelines and backends: ingestion, PostgreSQL,
+        APIs, Docker and CI/CD.
+      </p>
+      <p class="availability">
+        Available for a long-term contract, 4–5 hours per day, remote or hybrid.
+      </p>
+      <nav class="actions" aria-label="Contact links">
+        <a class="button primary" href="mailto:miran.asanin@gmail.com">Email me</a>
+        <a class="button" href="https://github.com/miranas" rel="me">GitHub</a>
+        <a class="button" href="https://www.linkedin.com/in/miran-a%C5%A1anin-58922b173/" rel="me">LinkedIn</a>
+      </nav>
+    </header>
+
+    <section id="about" aria-labelledby="about-title">
+      <h2 id="about-title">About</h2>
+      <p>
+        I am a Python developer based in Slovenia. I like systems where data
+        arrives continuously, has to be parsed and stored correctly, and then
+        has to be served fast and reliably.
+      </p>
+      <p>
+        My main project is a production air-quality platform: it ingests hourly
+        ARSO data, stores more than 508,000 measurements in PostgreSQL, and
+        serves current and historical data through an API. I built the
+        ingestion, the database schema, the caching, the Docker deployment and
+        the CI/CD pipeline. I am currently migrating the backend to FastAPI and
+        adding a low-cost sensor node.
+      </p>
+      <p>
+        I am looking for a long-term part-time contract where I can own a
+        backend or a data pipeline and keep it running.
+      </p>
+      <p>
+        Before software I led the logistics of a company that provided
+        emergency medical transport as a subcontractor, and ran a hospitality
+        business. Both meant planning, records, coordination and staying calm
+        when plans changed. I moved into Python development and now build the
+        systems I used to wish I had.
+      </p>
+    </section>
+
+    <section id="work" aria-labelledby="work-title">
+      <h2 id="work-title">Selected work</h2>
+
+      <article class="project">
+        <div class="project-head">
+          <h3>Air Pollution App</h3>
+          <p class="stack">Python · Flask · FastAPI · PostgreSQL · Redis · Docker · CI/CD</p>
+        </div>
+        <p>
+          A production platform for Slovenian air-quality data: 508,000+
+          measurements from 25 stations and 8 pollutants.
+        </p>
+        <ul>
+          <li>Built the ingestion pipeline: fetch ARSO XML, parse, validate and upsert idempotently.</li>
+          <li>Designed the PostgreSQL schema and handled repeated runs without duplicates.</li>
+          <li>Added Redis caching with fallbacks and async FastAPI versions of the main endpoints.</li>
+          <li>Deployed with Docker, Nginx, health checks and GitHub Actions; added monitoring and rate limiting.</li>
+        </ul>
+      </article>
+
+      <article class="project">
+        <div class="project-head">
+          <h3>Low-cost sensor node <span class="in-progress">in progress</span></h3>
+          <p class="stack">ESP32 · SPS30 · BME688 · Python · PostgreSQL</p>
+        </div>
+        <p>
+          A small air-quality node for places the official network does not
+          cover, built to feed the same pipeline as the ARSO data.
+        </p>
+        <ul>
+          <li>ESP32 with Sensirion SPS30 for PM1/2.5/4/10 and Bosch BME688 for temperature, humidity, pressure and raw gas resistance.</li>
+          <li>Designed around quality flags, humidity correction and comparison with the ARSO Nova Gorica station.</li>
+          <li>Goal: grow the first prototype into a larger network with research institutions; partner contacts are still in progress.</li>
+        </ul>
+      </article>
+
+      <article class="project">
+        <div class="project-head">
+          <h3>ARSO meteorological parser</h3>
+          <p class="stack">Python · XML · pytest · PostgreSQL</p>
+        </div>
+        <p>
+          Brought wind, temperature, humidity and pressure into the same
+          pipeline as the air-quality measurements.
+        </p>
+        <ul>
+          <li>Added a client for the public ARSO automatic weather station XML.</li>
+          <li>Parsed records with UTC timestamps and handled missing values and malformed stations.</li>
+          <li>Added tests for stations with and without wind, missing pressure and invalid XML.</li>
+        </ul>
+      </article>
+
+      <article class="project">
+        <div class="project-head">
+          <h3>AI/RAG agent</h3>
+          <p class="stack">Python · LangGraph · DeepSeek · Ollama · PostgreSQL/pgvector</p>
+        </div>
+        <p>
+          Question answering over air-quality data and documents, with
+          tool-backed answers.
+        </p>
+        <ul>
+          <li>Built a LangGraph agent with SQL, RAG and Redis tools.</li>
+          <li>Restricted SQL access to a read-only role with a SELECT-only guard and a row limit.</li>
+          <li>Connected the agent to the same PostgreSQL and Redis data as the API.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section id="skills" aria-labelledby="skills-title">
+      <h2 id="skills-title">Skills</h2>
+      <ul class="skills">
+        <li>Python</li>
+        <li>Flask</li>
+        <li>FastAPI</li>
+        <li>PostgreSQL</li>
+        <li>SQL</li>
+        <li>Redis</li>
+        <li>Docker</li>
+        <li>Linux</li>
+        <li>GitHub Actions</li>
+        <li>CI/CD</li>
+        <li>Nginx</li>
+        <li>Prometheus</li>
+        <li>Grafana</li>
+        <li>pytest</li>
+        <li>XML</li>
+        <li>Data pipelines</li>
+        <li>ETL</li>
+        <li>REST APIs</li>
+        <li>LangGraph</li>
+        <li>RAG</li>
+      </ul>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact</h2>
+      <p>
+        The fastest way to reach me is email:
+        <a href="mailto:miran.asanin@gmail.com">miran.asanin@gmail.com</a>.
+      </p>
+      <p>
+        GitHub: <a href="https://github.com/miranas" rel="me">github.com/miranas</a><br>
+        LinkedIn: <a href="https://www.linkedin.com/in/miran-a%C5%A1anin-58922b173/" rel="me">linkedin.com/in/miran-ašanin</a><br>
+        Location: Nova Gorica, Slovenia · remote or hybrid<br>
+        Languages: Slovenian (native), English (working), Italian (conversational)
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year">2026</span> Miran Asanin. Built as a static page for GitHub Pages.</p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
