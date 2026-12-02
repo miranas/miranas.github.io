@@ -4,20 +4,22 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Miran Ašanin — Python Backend & Data Pipeline Developer</title>
-  <meta name="description" content="Python backend and data pipeline developer. Ingestion, PostgreSQL, APIs, Docker and CI/CD. Available for a 4–5 hour/day contract.">
+  <meta name="description" content="Python backend and data pipeline developer: ingestion, PostgreSQL, APIs, a React frontend, Docker, CI/CD and air-quality IoT. Available for a 4–5 hour/day contract.">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <main>
     <header class="hero">
-      <p class="eyebrow">Python Backend &amp; Data Pipeline Developer</p>
+      <p class="eyebrow">Python Backend · Data Pipelines · Air-quality IoT</p>
       <h1>Miran Ašanin</h1>
       <p class="lead">
-        I build and fix data pipelines and backends: ingestion, PostgreSQL,
-        APIs, Docker and CI/CD.
+        I build and run data systems end to end: ingestion, PostgreSQL,
+        APIs, a React frontend, Docker and monitoring — plus a low-cost
+        air-quality sensor node.
       </p>
       <p class="availability">
-        Available for a long-term contract, 4–5 hours per day, remote or hybrid.
+        Available for contract work — 4–5 hours per day, project-based or
+        monthly retainer, remote.
       </p>
       <nav class="actions" aria-label="Contact links">
         <a class="button primary" href="mailto:miran.asanin@gmail.com">Email me</a>
@@ -29,17 +31,22 @@
     <section id="about" aria-labelledby="about-title">
       <h2 id="about-title">About</h2>
       <p>
-        I am a system developer based in Slovenia. 
+        I am a Python developer based in Slovenia. I like systems where data
+        arrives continuously, has to be parsed and stored correctly, and then
+        has to be served fast and reliably.
       </p>
       <p>
-        I currently work on a project which is a production air-quality platform: it ingests hourly
-        ARSO (Slovenian state agency for environment) air pollution measurements data from 25 stations accros the country, parses and stores measurements in PostgreSQL, and
-        serves current and historical data through an API and user interface. AI agent is added to interpret data clearly according to the user's need. System consists form
-        ingestion, the database schema, the caching, the Docker deployment and
-        the CI/CD pipeline. I am currently migrating the backend to FastAPI. Next step is own sensor stations system to be added to the curent state measurements which would result in more customed though indicative measuremens
+        My main project is a production air-quality platform. It ingests hourly
+        ARSO data (the Slovenian environment agency) from 25 stations across the
+        country, stores 508,000+ measurements in PostgreSQL, and serves current
+        and historical data through an API and a React/Next.js frontend. A
+        LangGraph AI agent answers questions over the same data, with SQL and RAG
+        tools. The system covers ingestion, the database schema, caching, Docker
+        deployment and CI/CD. I am migrating the backend to FastAPI and adding a
+        low-cost sensor node for indicative local measurements.
       </p>
       <p>
-        I am interested for a long-term part-time contract where I can own a
+        I am looking for a long-term part-time contract where I can own a
         backend or a data pipeline and keep it running.
       </p>
       <p>
@@ -57,7 +64,7 @@
       <article class="project">
         <div class="project-head">
           <h3>Air Pollution App</h3>
-          <p class="stack">Python · Flask · FastAPI · PostgreSQL · Redis · Docker · CI/CD</p>
+          <p class="stack">Python · Flask · FastAPI · PostgreSQL · Redis · React/Next.js · Docker · CI/CD</p>
         </div>
         <p>
           A production platform for Slovenian air-quality data: 508,000+
@@ -67,6 +74,7 @@
           <li>Built the ingestion pipeline: fetch ARSO XML, parse, validate and upsert idempotently.</li>
           <li>Designed the PostgreSQL schema and handled repeated runs without duplicates.</li>
           <li>Added Redis caching with fallbacks and async FastAPI versions of the main endpoints.</li>
+          <li>Built a React/Next.js frontend and a LangGraph agent for question answering over the data.</li>
           <li>Deployed with Docker, Nginx, health checks and GitHub Actions; added monitoring and rate limiting.</li>
         </ul>
       </article>
@@ -156,7 +164,8 @@
         GitHub: <a href="https://github.com/miranas" rel="me">github.com/miranas</a><br>
         LinkedIn: <a href="https://www.linkedin.com/in/miran-a%C5%A1anin-58922b173/" rel="me">linkedin.com/in/miran-ašanin</a><br>
         Location: Nova Gorica, Slovenia · remote or hybrid<br>
-        Languages: Slovenian (native), English (working), Italian (conversational)
+        Languages: Slovenian (native), English, Italian, Serbian and Croatian
+        (fluent), German (basic)
       </p>
     </section>
   </main>
